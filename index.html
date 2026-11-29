@@ -1,139 +1,35 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ćwiczenia audytoryjne – Ochrona środowiska i transport - https://ochrsroduken.github.io/transport1/</title>
-    <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f0f4f8;
-            color: #1e293b;
-            margin: 0;
-            padding: 20px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            box-sizing: border-box;
-        }
-        .container {
-            background-color: #ffffff;
-            max-width: 600px;
-            width: 100%;
-            padding: 32px;
-            border-radius: 12px;
-            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
-        }
-        h1 {
-            font-size: 24px;
-            color: #0f172a;
-            margin-top: 0;
-            margin-bottom: 8px;
-        }
-        p.subtitle {
-            color: #64748b;
-            font-size: 15px;
-            margin-top: 0;
-            margin-bottom: 24px;
-            line-height: 1.5;
-        }
-        .task-list {
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-        }
-        .task-card {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 18px 20px;
-            background-color: #f8fafc;
-            border: 1px solid #e2e8f0;
-            border-radius: 8px;
-            text-decoration: none;
-            color: #0f172a;
-            transition: all 0.2s ease;
-        }
-        .task-card:hover {
-            background-color: #eff6ff;
-            border-color: #3b82f6;
-            transform: translateY(-2px);
-        }
-        .task-title {
-            font-weight: 600;
-            font-size: 16px;
-            display: block;
-            margin-bottom: 4px;
-        }
-        .task-desc {
-            font-size: 13px;
-            color: #64748b;
-        }
-        .arrow {
-            font-size: 20px;
-            color: #3b82f6;
-            font-weight: bold;
-            margin-left: 12px;
-        }
-        footer {
-            margin-top: 28px;
-            text-align: center;
-            font-size: 12px;
-            color: #94a3b8;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#174b32">
+<meta name="description" content="Podstawy ochrony środowiska – ćwiczenia audytoryjne i interaktywne laboratoria UKEN.">
+<title>Podstawy ochrony środowiska – ćwiczenia interaktywne</title>
+<style>
+:root{--dark:#174b32;--green:#267748;--light:#edf7ef;--ink:#203c2c;--muted:#52695a;--line:#d6e6da;--white:#fff;--bg:#f4f8f5}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(120deg,#123c28,#267748);color:white;padding:42px 22px 38px} .wrap{width:min(1080px,100%);margin:auto}.eyebrow{font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;color:#d1ebd7;margin:0 0 10px}h1{font-size:clamp(27px,4.8vw,42px);line-height:1.14;margin:0 0 12px}header p:last-child{max-width:660px;margin:0;color:#e6f4e9}main{padding:26px 20px 36px}section{margin:0 0 28px}h2{font-size:20px;color:var(--dark);margin:0 0 12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:12px}.card{display:flex;align-items:center;gap:15px;text-decoration:none;color:var(--ink);background:white;border:1px solid var(--line);border-radius:12px;padding:20px 17px;min-height:120px;box-shadow:0 3px 12px #174b3209;transition:background .15s,border-color .15s}.card:hover{background:var(--light);border-color:var(--green)}.card:focus-visible,.skip:focus-visible{outline:3px solid #b77c13;outline-offset:3px}.number{display:grid;place-items:center;flex:0 0 44px;height:44px;border-radius:10px;background:var(--light);color:var(--dark);font-size:18px;font-weight:bold}.content{flex:1;min-width:0}.title{display:block;font-weight:bold;font-size:17px;line-height:1.35;margin:0 0 5px}.desc{display:block;color:var(--muted);font-size:14px}.arrow{flex:0 0 auto;font-size:25px;color:var(--green);font-weight:bold}.tag{display:inline-block;color:var(--dark);font-size:11px;letter-spacing:.6px;font-weight:bold;background:var(--light);border-radius:5px;padding:3px 7px;margin-bottom:6px;text-transform:uppercase}footer{border-top:1px solid var(--line);padding:22px 20px;text-align:center;color:var(--muted);font-size:13px}.skip{position:absolute;left:12px;top:-100px;padding:10px;background:white;color:var(--dark);z-index:1}.skip:focus{top:12px}@media(max-width:500px){header{padding:28px 18px}main{padding:20px 14px}.card{padding:15px 12px;gap:10px;min-height:100px}.number{flex-basis:36px;height:36px;font-size:15px}.title{font-size:16px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
 </head>
 <body>
-
-<div class="container">
-    <h1>Ćwiczenia interaktywne</h1>
-    <p class="subtitle">Wybierz odpowiednie ćwiczenie z listy poniżej, aby przejść do obliczeń i wygenerować raport z zadania.</p>
-
-    <div class="task-list">
-        <!-- Ćwiczenie 1 (już wgrane w repozytorium) -->
-        <a href="Ochrona_powietrza1.html" class="task-card">
-            <div>
-                <span class="task-title">1. Ochrona powietrza – część 1</span>
-                <span class="task-desc">Ćwiczenie audytoryjne 2</span>
-            </div>
-            <span class="arrow">→</span>
-        </a>
-
-        <!-- Ćwiczenie 2 (już wgrane w repozytorium) -->
-        <a href="Ochrona_powietrza2.html" class="task-card">
-            <div>
-                <span class="task-title">2. Ochrona powietrza – część 2</span>
-                <span class="task-desc">Ćwiczenie audytoryjne 2</span>
-            </div>
-            <span class="arrow">→</span>
-        </a>
-
-	<!-- Ćwiczenie 3 https://ochrsroduken.github.io/transport1/OZE_3.html -->
-        <a href="OZE_3.html" class="task-card">
-            <div>
-                <span class="task-title">3. OZE</span>
-                <span class="task-desc">Ćwiczenie audytoryjne 3</span>
-            </div>
-            <span class="arrow">→</span>
-        </a>	
-
-
-
-        <!-- Przykład kolejnego ćwiczenia (odblokuj, usuwając znaki komentarza poniżej, gdy wgrasz nowy plik) -->
-        <!--
-        <a href="transport_klimat.html" class="task-card">
-            <div>
-                <span class="task-title">3. Transport i klimat</span>
-                <span class="task-desc">Analiza śladu węglowego i dojazdów</span>
-            </div>
-            <span class="arrow">→</span>
-        </a>
-        -->
-    </div>
-
-    <footer>OchrSrodUKEN · Materiały dydaktyczne</footer>
-</div>
-
+<a class="skip" href="#materialy">Przejdź do materiałów</a>
+<header><div class="wrap"><p class="eyebrow">UKEN · Materiały dydaktyczne</p><h1>Podstawy ochrony środowiska</h1><p>Ćwiczenia audytoryjne, interaktywne laboratoria i materiały pomocnicze.</p></div></header>
+<main id="materialy" class="wrap">
+<section aria-labelledby="air"><h2 id="air">01 / Powietrze, zdrowie i transport</h2><div class="grid">
+<a class="card" href="./Ochrona_powietrza1.html"><span class="number" aria-hidden="true">01</span><span class="content"><span class="title">Ochrona powietrza atmosferycznego</span><span class="desc">Źródła zanieczyszczeń, oczyszczanie spalin i obliczenia emisji.</span></span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="card" href="./Ochrona_powietrza2.html"><span class="number" aria-hidden="true">02</span><span class="content"><span class="title">Transport i klimat</span><span class="desc">Emisje gazów cieplarnianych z transportu i sposoby ich redukcji.</span></span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="card" href="./Organizm.html"><span class="number" aria-hidden="true">03</span><span class="content"><span class="title">Skutki zdrowotne i środowiskowe</span><span class="desc">Oddziaływanie zanieczyszczeń powietrza na człowieka i środowisko.</span></span><span class="arrow" aria-hidden="true">→</span></a>
+</div></section>
+<section aria-labelledby="energy"><h2 id="energy">02 / Energia i odnawialne źródła energii</h2><div class="grid">
+<a class="card" href="./Audyt.html"><span class="number" aria-hidden="true">04</span><span class="content"><span class="title">Audyt energetyczny budynków</span><span class="desc">Bilans cieplny, straty energii i analiza modernizacji.</span></span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="card" href="./OZE_3.html"><span class="number" aria-hidden="true">05</span><span class="content"><span class="title">Laboratorium OZE</span><span class="desc">Fotowoltaika, energetyka wiatrowa, bilans energii i ekonomika.</span></span><span class="arrow" aria-hidden="true">→</span></a>
+</div></section>
+<section aria-labelledby="green"><h2 id="green">03 / Zielona uczelnia</h2><div class="grid">
+<a class="card" href="./Zielona_uczelnia_2026.html"><span class="number" aria-hidden="true">06</span><span class="content"><span class="tag">Zadanie</span><span class="title">Modernizacja energetyczna budynku</span><span class="desc">Bilans emisji, wybór inwestycji i rozwiązanie zadania projektowego.</span></span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="card" href="./Zielona_uczelnia_2026_help.html"><span class="number" aria-hidden="true">07</span><span class="content"><span class="tag">Materiał pomocniczy</span><span class="title">Zielona uczelnia – baza wiedzy</span><span class="desc">Dane liczbowe, współczynniki, wzory i kalkulatory.</span></span><span class="arrow" aria-hidden="true">→</span></a>
+</div></section>
+</main>
+<footer>OchrSrodUKEN · Podstawy ochrony środowiska · 2026</footer>
 </body>
 </html>
